@@ -1,0 +1,101 @@
+timestamp,equipment_id,failure_type,recommendation,rating,resolved,comments
+2026-06-07 14:09:11.641392,MTR-0003,Electrical Fault,Inspect electrical circuit,4,Yes,Temporary fix applied
+2026-05-01 14:09:11.641392,FAN-0002,Motor Overheating,Inspect cooling system,3,Yes,Root cause identified
+2026-05-07 14:09:11.641392,FAN-0002,Electrical Fault,Inspect electrical circuit,4,Yes,Performance improved after repair
+2026-05-14 14:09:11.641392,GBX-0002,Rotor Imbalance,Perform rotor balancing,5,No,Maintenance completed successfully
+2026-05-08 14:09:11.641392,GBX-0002,Pressure Spike,Check pressure relief valve,4,Yes,Root cause identified
+2026-05-03 14:09:11.641392,CMP-0002,Lubrication Failure,Replace lubricant and filter,5,Yes,Recommended follow-up inspection
+2026-06-04 14:09:11.641392,CMP-0002,Motor Overheating,Inspect cooling system,3,Yes,Performance improved after repair
+2026-05-09 14:09:11.641392,FAN-0002,Electrical Fault,Inspect electrical circuit,3,No,Maintenance completed successfully
+2026-06-01 14:09:11.641392,GBX-0002,Cooling Failure,Repair cooling fan,2,Yes,Issue resolved successfully
+2026-04-05 14:09:11.641392,CMP-0001,Rotor Imbalance,Perform rotor balancing,5,Yes,Monitoring required
+2026-03-18 14:09:11.641392,FAN-0001,Cooling Failure,Repair cooling fan,3,Yes,Temporary fix applied
+2026-04-14 14:09:11.641392,MTR-0003,Pressure Spike,Check pressure relief valve,3,No,Root cause identified
+2026-05-03 14:09:11.641392,CMP-0001,Pressure Spike,Check pressure relief valve,5,Yes,Root cause identified
+2026-05-16 14:09:11.641392,GBX-0001,Electrical Fault,Inspect electrical circuit,4,Yes,Root cause identified
+2026-06-03 14:09:11.641392,FAN-0001,Electrical Fault,Inspect electrical circuit,5,No,Recommended follow-up inspection
+2026-05-15 14:09:11.641392,CMP-0001,Pressure Spike,Check pressure relief valve,3,No,Issue resolved successfully
+2026-06-06 14:09:11.641392,CMP-0001,Pressure Spike,Check pressure relief valve,3,Yes,Monitoring required
+2026-05-19 14:09:11.641392,CRN-0001,Rotor Imbalance,Perform rotor balancing,5,No,Maintenance completed successfully
+2026-04-24 14:09:11.641392,CRN-0001,Pressure Spike,Check pressure relief valve,3,Yes,Recommended follow-up inspection
+2026-03-18 14:09:11.641392,FAN-0001,Electrical Fault,Inspect electrical circuit,5,Yes,Performance improved after repair
+2026-03-20 14:09:11.641392,MTR-0002,Electrical Fault,Inspect electrical circuit,2,Yes,Monitoring required
+2026-06-05 14:09:11.641392,MTR-0001,Pressure Spike,Check pressure relief valve,5,Yes,Monitoring required
+2026-05-08 14:09:11.641392,GBX-0002,Electrical Fault,Inspect electrical circuit,4,No,Issue resolved successfully
+2026-04-13 14:09:11.641392,FAN-0001,Pressure Spike,Check pressure relief valve,3,Yes,Performance improved after repair
+2026-05-23 14:09:11.641392,CRN-0001,Rotor Imbalance,Perform rotor balancing,2,Yes,Monitoring required
+2026-06-10 14:09:11.641392,CRN-0001,Rotor Imbalance,Perform rotor balancing,2,Yes,Root cause identified
+2026-06-12 14:09:11.641392,CMP-0002,Lubrication Failure,Replace lubricant and filter,4,No,Monitoring required
+2026-05-11 14:09:11.641392,GBX-0002,Bearing Failure,Replace bearing assembly,2,Yes,Temporary fix applied
+2026-05-14 14:09:11.641392,MTR-0002,Lubrication Failure,Replace lubricant and filter,5,Yes,Maintenance completed successfully
+2026-03-18 14:09:11.641392,FAN-0001,Electrical Fault,Inspect electrical circuit,3,No,Issue resolved successfully
+2026-06-02 14:09:11.641392,MTR-0002,Pressure Spike,Check pressure relief valve,4,No,Issue resolved successfully
+2026-06-08 14:09:11.641392,FAN-0001,Electrical Fault,Inspect electrical circuit,3,Yes,Temporary fix applied
+2026-04-10 14:09:11.641392,GBX-0002,Motor Overheating,Inspect cooling system,3,Yes,Monitoring required
+2026-05-30 14:09:11.641392,MTR-0002,Cooling Failure,Repair cooling fan,4,Yes,Issue resolved successfully
+2026-03-19 14:09:11.641392,GBX-0002,Electrical Fault,Inspect electrical circuit,2,No,Issue resolved successfully
+2026-04-05 14:09:11.641392,CMP-0002,Rotor Imbalance,Perform rotor balancing,5,No,Monitoring required
+2026-03-31 14:09:11.641392,GBX-0002,Electrical Fault,Inspect electrical circuit,5,No,Performance improved after repair
+2026-04-03 14:09:11.641392,CMP-0002,Electrical Fault,Inspect electrical circuit,5,Yes,Performance improved after repair
+2026-04-02 14:09:11.641392,CMP-0001,Rotor Imbalance,Perform rotor balancing,4,Yes,Monitoring required
+2026-06-03 14:09:11.641392,GBX-0001,Rotor Imbalance,Perform rotor balancing,5,Yes,Maintenance completed successfully
+2026-05-09 14:09:11.641392,MTR-0002,Lubrication Failure,Replace lubricant and filter,4,Yes,Issue resolved successfully
+2026-05-07 14:09:11.641392,MTR-0003,Lubrication Failure,Replace lubricant and filter,3,Yes,Temporary fix applied
+2026-03-25 14:09:11.641392,GBX-0002,Bearing Failure,Replace bearing assembly,3,Yes,Root cause identified
+2026-03-20 14:09:11.641392,FAN-0001,Electrical Fault,Inspect electrical circuit,2,Yes,Recommended follow-up inspection
+2026-05-04 14:09:11.641392,GBX-0001,Rotor Imbalance,Perform rotor balancing,4,Yes,Performance improved after repair
+2026-05-27 14:09:11.641392,FAN-0001,Rotor Imbalance,Perform rotor balancing,5,Yes,Performance improved after repair
+2026-05-16 14:09:11.641392,GBX-0002,Motor Overheating,Inspect cooling system,4,Yes,Recommended follow-up inspection
+2026-04-14 14:09:11.641392,GBX-0001,Cooling Failure,Repair cooling fan,4,No,Performance improved after repair
+2026-05-15 14:09:11.641392,MTR-0001,Rotor Imbalance,Perform rotor balancing,5,Yes,Performance improved after repair
+2026-03-18 14:09:11.641392,CMP-0002,Electrical Fault,Inspect electrical circuit,3,Yes,Performance improved after repair
+2026-05-13 14:09:11.641392,MTR-0001,Pressure Spike,Check pressure relief valve,5,No,Performance improved after repair
+2026-03-25 14:09:11.641392,FAN-0002,Lubrication Failure,Replace lubricant and filter,4,Yes,Issue resolved successfully
+2026-03-26 14:09:11.641392,MTR-0002,Lubrication Failure,Replace lubricant and filter,4,Yes,Temporary fix applied
+2026-06-02 14:09:11.641392,CRN-0001,Lubrication Failure,Replace lubricant and filter,5,Yes,Issue resolved successfully
+2026-05-07 14:09:11.641392,MTR-0003,Electrical Fault,Inspect electrical circuit,4,Yes,Monitoring required
+2026-05-24 14:09:11.641392,MTR-0002,Pressure Spike,Check pressure relief valve,3,Yes,Monitoring required
+2026-04-09 14:09:11.641392,MTR-0002,Electrical Fault,Inspect electrical circuit,1,Yes,Root cause identified
+2026-06-02 14:09:11.641392,FAN-0001,Rotor Imbalance,Perform rotor balancing,5,Yes,Temporary fix applied
+2026-04-15 14:09:11.641392,FAN-0001,Bearing Failure,Replace bearing assembly,4,Yes,Maintenance completed successfully
+2026-05-14 14:09:11.641392,GBX-0002,Rotor Imbalance,Perform rotor balancing,5,No,Root cause identified
+2026-04-12 14:09:11.641392,FAN-0002,Motor Overheating,Inspect cooling system,5,No,Maintenance completed successfully
+2026-03-21 14:09:11.641392,MTR-0002,Rotor Imbalance,Perform rotor balancing,4,Yes,Issue resolved successfully
+2026-03-22 14:09:11.641392,FAN-0002,Motor Overheating,Inspect cooling system,4,Yes,Recommended follow-up inspection
+2026-04-20 14:09:11.641392,CMP-0002,Electrical Fault,Inspect electrical circuit,4,Yes,Maintenance completed successfully
+2026-04-16 14:09:11.641392,MTR-0002,Motor Overheating,Inspect cooling system,3,No,Recommended follow-up inspection
+2026-04-11 14:09:11.641392,MTR-0003,Bearing Failure,Replace bearing assembly,5,Yes,Temporary fix applied
+2026-03-17 14:09:11.641392,MTR-0001,Bearing Failure,Replace bearing assembly,3,No,Performance improved after repair
+2026-05-10 14:09:11.641392,CRN-0001,Lubrication Failure,Replace lubricant and filter,5,Yes,Recommended follow-up inspection
+2026-05-01 14:09:11.641392,FAN-0001,Electrical Fault,Inspect electrical circuit,3,Yes,Recommended follow-up inspection
+2026-04-10 14:09:11.641392,CMP-0001,Electrical Fault,Inspect electrical circuit,2,Yes,Temporary fix applied
+2026-04-22 14:09:11.641392,CMP-0002,Motor Overheating,Inspect cooling system,4,Yes,Issue resolved successfully
+2026-05-31 14:09:11.641392,FAN-0001,Electrical Fault,Inspect electrical circuit,3,Yes,Performance improved after repair
+2026-05-17 14:09:11.641392,MTR-0001,Pressure Spike,Check pressure relief valve,3,Yes,Temporary fix applied
+2026-05-13 14:09:11.641392,CRN-0001,Bearing Failure,Replace bearing assembly,5,Yes,Temporary fix applied
+2026-03-19 14:09:11.641392,GBX-0001,Lubrication Failure,Replace lubricant and filter,5,Yes,Monitoring required
+2026-06-06 14:09:11.641392,FAN-0001,Pressure Spike,Check pressure relief valve,4,Yes,Maintenance completed successfully
+2026-03-28 14:09:11.641392,FAN-0001,Electrical Fault,Inspect electrical circuit,4,Yes,Issue resolved successfully
+2026-05-29 14:09:11.641392,GBX-0002,Lubrication Failure,Replace lubricant and filter,4,Yes,Monitoring required
+2026-06-03 14:09:11.641392,MTR-0001,Bearing Failure,Replace bearing assembly,4,Yes,Performance improved after repair
+2026-04-01 14:09:11.641392,MTR-0002,Bearing Failure,Replace bearing assembly,5,Yes,Maintenance completed successfully
+2026-06-05 14:09:11.641392,MTR-0003,Rotor Imbalance,Perform rotor balancing,1,No,Performance improved after repair
+2026-05-10 14:09:11.641392,GBX-0001,Rotor Imbalance,Perform rotor balancing,5,Yes,Recommended follow-up inspection
+2026-05-01 14:09:11.641392,MTR-0003,Electrical Fault,Inspect electrical circuit,3,Yes,Recommended follow-up inspection
+2026-05-25 14:09:11.641392,MTR-0001,Cooling Failure,Repair cooling fan,4,Yes,Monitoring required
+2026-04-29 14:09:11.641392,GBX-0002,Rotor Imbalance,Perform rotor balancing,2,Yes,Performance improved after repair
+2026-05-30 14:09:11.641392,MTR-0002,Bearing Failure,Replace bearing assembly,3,Yes,Maintenance completed successfully
+2026-03-28 14:09:11.641392,MTR-0001,Motor Overheating,Inspect cooling system,4,Yes,Monitoring required
+2026-04-05 14:09:11.641392,FAN-0001,Rotor Imbalance,Perform rotor balancing,5,Yes,Issue resolved successfully
+2026-04-08 14:09:11.641392,CMP-0002,Cooling Failure,Repair cooling fan,5,Yes,Root cause identified
+2026-03-30 14:09:11.641392,CMP-0002,Bearing Failure,Replace bearing assembly,2,Yes,Recommended follow-up inspection
+2026-06-08 14:09:11.641392,CMP-0002,Lubrication Failure,Replace lubricant and filter,4,Yes,Maintenance completed successfully
+2026-03-19 14:09:11.641392,CMP-0002,Electrical Fault,Inspect electrical circuit,5,Yes,Root cause identified
+2026-04-11 14:09:11.641392,CRN-0001,Electrical Fault,Inspect electrical circuit,5,Yes,Issue resolved successfully
+2026-03-22 14:09:11.641392,FAN-0001,Pressure Spike,Check pressure relief valve,2,Yes,Monitoring required
+2026-03-23 14:09:11.641392,GBX-0002,Electrical Fault,Inspect electrical circuit,4,Yes,Issue resolved successfully
+2026-04-11 14:09:11.641392,CMP-0001,Rotor Imbalance,Perform rotor balancing,3,Yes,Performance improved after repair
+2026-05-28 14:09:11.641392,CMP-0001,Cooling Failure,Repair cooling fan,5,Yes,Performance improved after repair
+2026-06-06 14:09:11.641392,GBX-0001,Electrical Fault,Inspect electrical circuit,3,Yes,Maintenance completed successfully
+2026-03-27 14:09:11.641392,MTR-0003,Pressure Spike,Check pressure relief valve,3,Yes,Issue resolved successfully
+2026-04-13 14:09:11.641392,MTR-0003,Pressure Spike,Check pressure relief valve,4,No,Recommended follow-up inspection
